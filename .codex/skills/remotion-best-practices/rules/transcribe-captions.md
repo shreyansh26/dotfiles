@@ -9,6 +9,8 @@ metadata:
 
 To transcribe audio to generate captions in Remotion, you can use the [`transcribe()`](https://www.remotion.dev/docs/install-whisper-cpp/transcribe) function from the [`@remotion/install-whisper-cpp`](https://www.remotion.dev/docs/install-whisper-cpp) package.
 
+For audio understanding alone, use native audio input when available and authorized. Use the following workflow when timestamped captions are required.
+
 ## Prerequisites
 
 First, the @remotion/install-whisper-cpp package needs to be installed.
